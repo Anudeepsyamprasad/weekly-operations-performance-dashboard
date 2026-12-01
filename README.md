@@ -20,9 +20,9 @@ refresh it automatically every Monday.
 
 <img width="959" height="476" alt="Google Sheets dashboard for case study 1" src="https://github.com/user-attachments/assets/4998ce93-9d54-4751-b29c-750ac18f15ba" />
 
-## What it shows, mapped to a Business Analyst role
+## Skills demonstrated
 
-| Role need | Where to find it |
+| Skill | Where to find it |
 |---|---|
 | Maintain and refresh WBRs | One command per WBR (`refresh_wbr.py`, `refresh_olist_wbr.py`), scheduled every Monday in [GitHub Actions](.github/workflows/wbr-refresh.yml); any past week can be replayed with `--week` |
 | SQL: joins and aggregate/analytical functions | [Star schema](olist_wbr/sql/02_build_model.sql) joining 8 tables; anti-joins in the [data-quality checks](olist_wbr/sql/01_data_quality_checks.sql); `LAG`, `ROW_NUMBER`, rolling `AVG() OVER`, `FILTER`, `FULL OUTER JOIN`, CTEs throughout |
