@@ -13,6 +13,20 @@ refresh it automatically every Monday.
 | Headline finding | 46% of extra errors trace to one team and workflow | Same symptom in two weeks, opposite causes: a **carrier delay** (Mar 2018) and a **shortened delivery promise** (Aug 2018) |
 | Folder | [`wbr/`](wbr/README.md) | [`olist_wbr/`](olist_wbr/README.md) |
 
+## Repo map
+
+Both case studies live on `main`, each in its own folders:
+
+| Case study 1: Team operations (synthetic data) | Case study 2: Marketplace fulfilment (real Olist data) |
+|---|---|
+| [`sql/`](sql/): v1 SQL queries behind the Google Sheets dashboard | [`olist_wbr/sql/`](olist_wbr/sql/): checks → star schema → WBR sections, plus an ad-hoc query |
+| [`data/`](data/): v1 weekly metrics export | [`olist_wbr/data/`](olist_wbr/data/): Olist Parquet files, assumed AOP plan, targets, holiday calendar |
+| [`findings/`](findings/): v1 findings and recommendations | [`olist_wbr/outputs/`](olist_wbr/outputs/): weekly WBR packs (summary, Excel, charts, alerts) and Tableau extracts |
+| [`screenshots/`](screenshots/): v1 dashboard screenshot | [`olist_wbr/docs/`](olist_wbr/docs/): request log, alert rules, Tableau build spec |
+| [`wbr/`](wbr/README.md): v2 automated WBR (SQL, Python, tests, outputs) | [`olist_wbr/README.md`](olist_wbr/README.md): findings and how it works |
+
+Shared: [`docs/incident_log.md`](docs/incident_log.md) (reporting incidents from both case studies) and [`.github/workflows/`](.github/workflows/) (refreshes and tests both WBRs every Monday).
+
 ## Live dashboards
 
 - **Tableau Public** (case study 2): _link to be added once published_. Built from [`olist_wbr/outputs/tableau/`](olist_wbr/outputs/tableau/) following the [build spec](olist_wbr/docs/tableau_build_spec.md).
@@ -47,20 +61,6 @@ pytest wbr/tests olist_wbr/tests           # 17 tests
 ```
 
 The SQL is PostgreSQL syntax and runs on DuckDB, so no database server is needed.
-
-## Repository map
-
-```
-wbr/                 Case study 1: synthetic team-ops WBR (v2), SQL, tests, outputs
-olist_wbr/           Case study 2: Olist fulfilment WBR
-  data/              Olist Parquet files, assumed AOP plan, targets, holiday calendar
-  sql/               01 checks -> 02 model -> 03-08 WBR sections, plus an ad-hoc query
-  outputs/<week>/    WBR summary, Excel pack, charts, alerts
-  outputs/tableau/   Extracts for Tableau Public
-  docs/              Request log, alert rules, Tableau build spec
-docs/incident_log.md Reporting incidents, root-caused
-sql/, findings/      Case study 1, v1: the original SQL and findings behind the Google Sheet
-```
 
 ## Case study 1 correction
 
