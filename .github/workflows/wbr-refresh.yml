@@ -1,6 +1,6 @@
 name: WBR refresh
 
-# Runs the tests and rebuilds the WBR every Monday morning (IST),
+# Runs the tests and rebuilds both WBRs every Monday morning (IST),
 # on every push, and on demand from the Actions tab.
 on:
   push:
@@ -17,12 +17,20 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r wbr/requirements.txt
-      - name: Test KPI calculations
+      - name: Test KPI calculations (case study 1, synthetic team ops)
         run: pytest wbr/tests -q
-      - name: Refresh the WBR
+      - name: Refresh the team ops WBR
         run: python wbr/refresh_wbr.py
-      - name: Upload the WBR pack
+      - name: Test KPI calculations (case study 2, Olist fulfilment)
+        run: pytest olist_wbr/tests -q
+      - name: Refresh the Olist fulfilment WBR (callouts and alerts go to the run summary)
+        run: |
+          python olist_wbr/refresh_olist_wbr.py
+          python olist_wbr/refresh_olist_wbr.py --week 2018-03-26
+      - name: Upload the WBR packs
         uses: actions/upload-artifact@v4
         with:
-          name: wbr-pack
-          path: wbr/outputs/
+          name: wbr-packs
+          path: |
+            wbr/outputs/
+            olist_wbr/outputs/

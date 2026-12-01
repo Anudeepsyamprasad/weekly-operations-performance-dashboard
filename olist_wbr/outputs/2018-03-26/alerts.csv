@@ -1,0 +1,6 @@
+rule,severity,message
+target_miss_streak,high,On-time delivery % missed target 4 weeks running (73.77 vs 93.00).
+target_miss_streak,high,Delivery days missed target 13+ weeks running (15.06 vs 12.00).
+target_miss_streak,high,1-2 star review % missed target 9 weeks running (23.35 vs 13.00).
+concentrated_late_deliveries,medium,Seller state SP explains 86% of excess late orders (770 orders).
+concentrated_late_deliveries,medium,Distance band 250-750 km explains 60% of excess late orders (524 orders).

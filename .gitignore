@@ -1,2 +1,4 @@
 __pycache__/
 .pytest_cache/
+# Raw Kaggle download (re-create with olist_wbr/data/prepare_olist.py)
+olist_wbr/data/raw/

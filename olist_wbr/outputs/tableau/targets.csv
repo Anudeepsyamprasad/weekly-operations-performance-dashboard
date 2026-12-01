@@ -1,0 +1,6 @@
+metric,target,direction,unit,description
+on_time_pct,93.0,higher_is_better,%,Orders delivered on or before the promised date (by promised week)
+delivery_days,12.0,lower_is_better,days,Average purchase-to-delivery days (by delivered week)
+dispatch_on_time_pct,90.0,higher_is_better,%,Items handed to the carrier by the seller's shipping deadline
+low_review_pct,13.0,lower_is_better,%,Share of reviews with 1 or 2 stars (by review week)
+cancel_pct,0.8,lower_is_better,%,Orders canceled or unavailable (by purchase week)
