@@ -68,9 +68,9 @@ From [`outputs/WBR_summary.md`](outputs/WBR_summary.md), week of 5 Oct 2026 (lat
 The SQL is PostgreSQL syntax. The refresh runs it through DuckDB on the CSV
 files, so anyone can reproduce it without a database server.
 
-## How this maps to a Business Analyst role
+## Skills demonstrated
 
-| Role need | Where it is |
+| Skill | Where it is |
 |---|---|
 | Maintain and refresh WBRs | `refresh_wbr.py`, one command; scheduled in GitHub Actions |
 | Build reports and dashboards | Excel WBR pack, Google Sheets tabs, charts |
@@ -80,7 +80,7 @@ files, so anyone can reproduce it without a database server.
 | Automate existing processes | Manual weekly pull replaced by a tested, scheduled script |
 | SQL joins, aggregates, analytical functions | `LAG`, `ROW_NUMBER`, rolling `AVG ... OVER`, CTEs, joins |
 | Python / scripting | `refresh_wbr.py`, `generate_synthetic_data.py`, `pytest` |
-| Data visualization (Tableau / QuickSight) | Charts + clean extract for BI tools |
+| Data visualization | Charts + clean extract for BI tools |
 
 ## Data
 
