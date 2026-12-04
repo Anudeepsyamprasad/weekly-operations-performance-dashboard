@@ -29,7 +29,7 @@ Shared: [`docs/incident_log.md`](docs/incident_log.md) (reporting incidents from
 
 ## Live dashboards
 
-- **Tableau Public** (case study 2): _link to be added once published_. Built from [`olist_wbr/outputs/tableau/`](olist_wbr/outputs/tableau/) following the [build spec](olist_wbr/docs/tableau_build_spec.md).
+- **[Tableau Public dashboard](https://public.tableau.com/app/profile/anudeep.syamprasad.rotta/viz/OlistFulfilmentWBR/Dashboard1)** (case study 2): KPIs, on-time trend vs the 93% target, and late % by region and distance. Built from [`olist_wbr/outputs/tableau/`](olist_wbr/outputs/tableau/) following the [build spec](olist_wbr/docs/tableau_build_spec.md).
 - **[Google Sheets dashboard](https://docs.google.com/spreadsheets/d/1JMYr6Crc37rYLAKmLGatFd8JOZos8KqSbY_yd6HPihk/edit?usp=sharing)** (case study 1, v1).
 
 <img width="959" height="476" alt="Google Sheets dashboard for case study 1" src="https://github.com/user-attachments/assets/4998ce93-9d54-4751-b29c-750ac18f15ba" />
