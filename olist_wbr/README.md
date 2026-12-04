@@ -85,4 +85,4 @@ the team would actually have seen that Monday.
 - The public extract tails off after 22 Aug 2018, so the WBR stops at the last complete week. Order status is the final status at extract time, so a replayed week's cancellation rate uses information from later.
 - This is a sample of Olist's marketplace, not all of it. It does not show carrier names, so carrier findings are at state and leg level.
 
-_Data: Olist, Brazilian E-Commerce Public Dataset, CC BY-NC-SA 4.0. Not Amazon data._
+_Data: Olist, Brazilian E-Commerce Public Dataset, CC BY-NC-SA 4.0.
